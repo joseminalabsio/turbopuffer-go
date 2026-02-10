@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.12.1 (2026-02-10)
+
+Full Changelog: [v1.12.0...v1.12.1](https://github.com/turbopuffer/turbopuffer-go/compare/v1.12.0...v1.12.1)
+
+### Bug Fixes
+
+* **encoder:** correctly serialize NullStruct ([4023b4e](https://github.com/turbopuffer/turbopuffer-go/commit/4023b4ee28276f56696289b9481863a2bdf8bc44))
+
 ## 1.12.0 (2026-02-08)
 
 Full Changelog: [v1.11.0...v1.12.0](https://github.com/turbopuffer/turbopuffer-go/compare/v1.11.0...v1.12.0)
